@@ -1,0 +1,13 @@
+============================================================
+TRACE SUMMARY REPORT: test_data1.pfw
+============================================================
+
+Total Events: 12
+Total Duration: 0.43 ms
+
+Events by Category:
+  POSIX: 12
+
+Top 15 Event Types:
+  read: 11
+  Fread: 1

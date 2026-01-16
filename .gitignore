@@ -1,0 +1,31 @@
+# Python virtual environment
+dftracer_env/
+
+# DFTracer repository (has its own git)
+dftracer/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large binary files (optional - remove to track trace files)
+# *.pfw
+# *.pfw.gz
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+CLAUDE.md
+SESSION_LOG.md

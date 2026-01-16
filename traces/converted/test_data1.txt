@@ -1,0 +1,102 @@
+================================================================================
+DFTracer Trace - Text Export
+Generated: 2026-01-16 12:39:56
+Total Events: 12
+================================================================================
+
+Event 1:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 10 us
+  Duration: 60 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 2:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 40 us
+  Duration: 10 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 3:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 120 us
+  Duration: 60 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 4:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 210 us
+  Duration: 40 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 5:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 230 us
+  Duration: 10 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 6:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 10 us
+  Duration: 50 us
+  Args: {'hostname': '1d9bd41c01e6', 'mode': 511, 'fname': '/dlio/data1'}
+
+Event 7:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 40 us
+  Duration: 50 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 8:
+  Name: Fread
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 110 us
+  Duration: 80 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 9:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 140 us
+  Duration: 45 us
+  Args: {'hostname': '1d9bd41c01e6', 'mode': 511, 'fname': '/dlio/data1/train/'}
+
+Event 10:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 160 us
+  Duration: 20 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 11:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 189 us
+  Duration: 4 us
+  Args: {'hostname': '1d9bd41c01e6'}
+
+Event 12:
+  Name: read
+  Category: POSIX
+  PID: 0, TID: 19
+  Timestamp: 220 us
+  Duration: 5 us
+  Args: {'hostname': '1d9bd41c01e6', 'mode': 511, 'fname': '/dlio/data1/valid/'}
+

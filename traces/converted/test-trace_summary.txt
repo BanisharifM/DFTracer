@@ -1,0 +1,37 @@
+============================================================
+TRACE SUMMARY REPORT: test-trace.pfw.gz
+============================================================
+
+Total Events: 75394
+Total Duration: 939343.19 ms
+
+Events by Category:
+  POSIX: 71304
+  dftracer: 1034
+  storage: 1031
+  dataloader: 800
+  ai_framework: 405
+  reader: 402
+  compute: 400
+  config: 8
+  data_loader: 5
+  dlio_benchmark: 2
+  pipeline: 2
+  ai_root: 1
+
+Top 15 Event Types:
+  pread: 70016
+  FH: 1028
+  FileStorage.get_uri: 1027
+  access: 1024
+  TFReader._parse_image: 400
+  TFFramework.trace_object: 400
+  compute: 400
+  fetch.iter: 400
+  fetch.block: 400
+  open: 128
+  close: 128
+  ConfigArguments.build_sample_map_iter: 4
+  fork: 4
+  TFFramework.get_loader: 3
+  SH: 2
